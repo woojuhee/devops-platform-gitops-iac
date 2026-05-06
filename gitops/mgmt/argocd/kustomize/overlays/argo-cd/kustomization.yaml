@@ -1,0 +1,24 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: argo-cd
+resources:
+- ./crds/crd-application.yaml
+- ./crds/crd-applicationset.yaml
+- ./crds/crd-project.yaml
+
+- ../../base
+
+patches:
+  - target:
+      kind: Ingress
+      name: argocd-server
+    patch: |-
+      - op: replace
+        path: /spec/rules/0/host
+        value: "argocd.example.com"
+      - op: replace
+        path: /spec/tls/0/hosts/0
+        value: "argocd.example.com"
+      - op: replace
+        path: /spec/tls/0/secretName
+        value: "argocd-example-tls"

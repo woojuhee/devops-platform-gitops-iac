@@ -1,0 +1,27 @@
+global:
+  imageRegistry: ""
+  imagePullSecrets: []
+  storageClass: "nfs-client"
+
+auth:
+  adminUser: admin
+  adminPassword: "CHANGE_ME"
+
+ingress:
+  enabled: true
+  ingressClassName: nginx
+  hostname: keycloak.example.com
+  tls: true
+  extraTls:
+  - hosts:
+    - keycloak.example.com
+    secretName: keycloak-example-tls
+postgresql:
+  enabled: true
+  auth:
+    postgresPassword: "CHANGE_ME"
+    username: bn_keycloak
+    password: "CHANGE_ME"
+    database: bitnami_keycloak
+    existingSecret: ""
+  architecture: standalone

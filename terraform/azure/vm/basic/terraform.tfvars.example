@@ -1,0 +1,16 @@
+project_name   = "gitops-vm"
+location       = "koreacentral"
+admin_username = "azureuser"
+vm_size        = "Standard_B2s"
+
+allowed_inbound_rules = [
+  {
+    name        = "allow-ssh"
+    priority    = 1001
+    port        = 22
+    source_cidr = "0.0.0.0/0"
+    protocol    = "Tcp"
+    access      = "Allow"
+    destination = "*"
+  }
+]

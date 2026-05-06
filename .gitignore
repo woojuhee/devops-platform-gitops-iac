@@ -1,0 +1,222 @@
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.vscode
+.idea
+*.iml
+
+# Build artifacts
+dist/
+build/
+*.o
+*.a
+*.so
+*.dylib
+
+# Dependencies
+node_modules/
+vendor/
+venv/
+env/
+__pycache__/
+*.egg-info/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========== TERRAFORM ==========
+# Local Terraform runtime/cache directories
+.terraform/
+**/.terraform/
+**/.terraform/*
+
+# Keep provider lock files for reproducible init/validate results
+!**/.terraform.lock.hcl
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# .tfvars files (sensitive data)
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+
+# Ignore override files as they are usually used to override resources locally
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform crash log files
+crash.log
+crash.*.log
+
+# Local Terraform CLI config and binary plans
+.terraformrc
+terraform.rc
+*.tfplan
+*.tfout
+tfplan
+tfplan.*
+
+# Exclude all .tfvars files, which are likely to contain sensitive data
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+
+# Ignore .env files for Terraform
+.env
+.env.*
+!.env.example
+
+# ========== DOCKER ==========
+# Docker compose
+docker-compose.override.yml
+
+# Docker secrets
+.dockercfg
+.docker/
+
+# ========== KUBERNETES & HELM ==========
+# Helm generated files
+**/helm/generated/
+**/kustomize/base/generated/
+
+# Helm temp files
+*.tgz
+.helm/
+**/.helm/
+
+# kubeconfig files
+kubeconfig
+kubeconfig.*
+*.kubeconfig
+.kube/
+**/.kube/
+
+# kustomize overlays temp output (unless committed)
+# Uncommit if you want to commit generated overlays
+
+# ========== ARGOCD ==========
+# ArgoCD local cache
+.argocd/
+argocd-cache/
+
+# ========== GIT ==========
+.git/
+.gitmodules
+
+# ========== CREDENTIALS & SECRETS ==========
+# Never commit sensitive data
+secrets/
+.secrets
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+.htpasswd
+.passwd
+
+# Environment specific files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# SSH keys
+**/ssh/id_*
+!**/ssh/id_*.pub
+**/.ssh/
+
+# ========== BACKUP & TEMPORARY ==========
+*.bak
+*.backup
+*~
+*.tmp
+*.temp
+.tmp/
+
+# OS temporary files
+._*
+.AppleDouble
+.DS_Store
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Makefile generated artifacts (if any)
+*.out
+dist/
+
+# Local testing artifacts
+test-results/
+coverage/
+.coverage/
+
+# ========== EDITOR BACKUPS ==========
+*~
+*.swp
+*.swo
+*.swn
+.*.sw[a-z]
+*.un~
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Vim
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+*.un~
+Session.vim
+.netrwhist
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ========== GENERATED FILES ==========
+# These should typically not be committed
+*.pb.go
+*.generated.go
+*.generated.ts
+*.generated.js

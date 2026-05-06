@@ -1,0 +1,15 @@
+vsphere_user         = "administrator@vsphere.local"
+vsphere_password     = "replace-me"
+vsphere_server       = "vcenter.example.local"
+allow_unverified_ssl = true
+
+datacenter_name = "Datacenter"
+cluster_name    = "Cluster"
+datastore_name  = "Datastore"
+network_name    = "VM Network"
+template_name   = "ubuntu-server-template"
+
+vm_name      = "gitops-vm"
+num_cpus     = 2
+memory_mb    = 4096
+disk_size_gb = 40

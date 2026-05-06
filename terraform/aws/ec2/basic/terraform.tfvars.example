@@ -1,0 +1,15 @@
+project_name   = "gitops-ec2"
+region         = "ap-northeast-2"
+instance_type  = "t3.micro"
+vpc_cidr       = "10.30.0.0/16"
+subnet_cidr    = "10.30.1.0/24"
+
+allowed_inbound_rules = [
+  {
+    description = "SSH"
+    from_port   = 22
+    to_port     = 22
+    protocol    = "tcp"
+    cidr_block  = "0.0.0.0/0"
+  }
+]

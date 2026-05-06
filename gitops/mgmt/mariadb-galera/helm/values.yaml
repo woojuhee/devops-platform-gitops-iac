@@ -1,0 +1,22 @@
+global:
+  storageClass: nfs-client
+
+image:
+  debug: true
+  repository: bitnami/mariadb-galera
+  tag: 11.0.3-debian-11-r7
+
+rootUser:
+  password: "CHANGE_ME"
+
+db:
+  password: "CHANGE_ME"
+
+galera:
+  mariabackup:
+    password: "CHANGE_ME"
+
+replicaCount: 3
+
+persistence:
+  enabled: true

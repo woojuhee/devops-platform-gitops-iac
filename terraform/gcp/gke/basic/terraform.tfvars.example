@@ -1,0 +1,14 @@
+project_id = "my-gcp-project-id"
+
+project_name   = "gitops-gke"
+region         = "asia-northeast3"
+node_locations = ["asia-northeast3-a", "asia-northeast3-b"]
+node_count     = 2
+machine_type   = "e2-standard-2"
+
+# master_authorized_networks = [
+#   {
+#     cidr_block   = "203.0.113.10/32"
+#     display_name = "office"
+#   }
+# ]

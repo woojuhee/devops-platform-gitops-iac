@@ -1,0 +1,14 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: gpu-operator-prj
+  namespace: argo-cd
+spec:
+  sourceRepos:
+    - 'https://github.com/woojuhee/devops-platform-gitops-iac.git'
+  destinations:
+    - namespace: gpu-operator
+      server: https://kubernetes.default.svc
+  clusterResourceWhitelist:
+    - group: '*'
+      kind: '*'

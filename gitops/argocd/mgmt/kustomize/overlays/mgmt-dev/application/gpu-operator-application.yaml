@@ -1,0 +1,22 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: gpu-operator-application
+  namespace: argo-cd
+spec:
+  project: gpu-operator-prj
+  source:
+    repoURL: https://github.com/woojuhee/devops-platform-gitops-iac.git
+    targetRevision: master
+    path: gitops/mgmt/gpu-operator/kustomize/overlays/gpu-operator
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: gpu-operator
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+    - Validate=false
+    - SkipDryRunOnMissingResource=true
+    - ApplyOutOfSyncOnly=true
